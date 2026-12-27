@@ -207,4 +207,4 @@ a:hover{color:var(--verde)}
 .solucao .elos{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
 #caela{scroll-margin-top:5.5rem}
 .solucao .breve{font-size:.85rem;color:var(--verde);border:1px solid var(--linha);border-radius:999px;padding:.2rem .75rem;background:var(--papel)}
-@media (max-width:860px){.solucoes,
+@media (max-width:860px){.solucoes{grid-template-columns:1fr}}
